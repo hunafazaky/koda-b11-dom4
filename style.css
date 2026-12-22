@@ -73,3 +73,13 @@ a:hover {
 button[type="submit"] {
   background-color: gold;
 }
+
+@media (width < 768px) {
+  body {
+    padding: 12px;
+  }
+
+  body > form > div {
+    padding: 12px;
+  }
+}
